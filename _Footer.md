@@ -1,3 +1,4 @@
+
 1、配置文件 ： /app/config/config.php
 <?php
 /*
